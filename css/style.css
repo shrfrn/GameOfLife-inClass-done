@@ -1,0 +1,44 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+
+div button {
+    padding: 5px 10px;
+    background-color: lightblue;
+    border: none;
+    border-radius: 5px;
+    
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+table {
+    margin: 0 auto;
+}
+
+table, td {
+    border: 1px solid black;
+}
+
+.board td {
+    width: 30px;
+    height: 30px;
+
+    padding: 10px;
+    text-align: center;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.board td:hover {
+    background-color: lightsalmon;
+}
+
+.occupied {
+    background-color: lightgray;
+}
